@@ -1,0 +1,92 @@
+/* HEADER GRADIENT */
+.header-gradient {
+  background: linear-gradient(90deg, #5b2cff, #d81b60);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-gradient h1,
+.header-gradient p {
+  color: white !important;
+}
+
+/* SEARCH BAR */
+.search-wrapper {
+  width: 95%;
+  position: relative;
+  margin: 0 auto;
+}
+.search-wrapper input {
+  width: 100%;
+  padding-right: 3rem;
+  height: 3rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+.search-wrapper input:focus {
+  border-color: #5b2cff;
+}
+.search-btn {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background-color: transparent;
+  height: 2.2rem;
+  width: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.search-btn i {
+  color: #3a00cc;
+  font-size: 1.5rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.search-btn:hover i {
+  color: #5b2cff;
+  transform: scale(1.2);
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+/* HEADER TABLE*/
+.custom-header th {
+  background-color: #532bcf;
+  opacity: 0.8;
+  color: white;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+.result-card {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.result-card table {
+  width: 100%;
+}
+
+/* jadwal akademik */
+
+.academic-schedule {
+  width: 60%;
+}
+
+.academic-schedule table {
+  font-size: 0.85rem;
+}
+
+.academic-schedule td {
+  padding: 10px 10px;
+  vertical-align: middle;
+}
